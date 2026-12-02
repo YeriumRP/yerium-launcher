@@ -1,7 +1,7 @@
 {
-  "version": "0.5.8",
-  "downloadUrl": "https://github.com/YeriumRP/yerium-launcher/releases/download/v0.5.8/YeriumRP-0.5.8-win-x64.zip",
-  "sha256": "9a9a439d3cfdd2ae6ad7b11e1650bee97ea4e53effad083fa5bd39017c0fdb2c",
-  "notes": "Versão de teste: somente número da versão 0.5.8. Nenhuma alteração no visual, mods, NeoForge ou atualizador nativo.",
-  "publishedAt": "2026-11-13T18:40:39Z"
+  "version": "6.0.0",
+  "downloadUrl": "https://github.com/YeriumRP/yerium-launcher/releases/download/v6.0.0/YeriumRP-6.0.0-win-x64.zip",
+  "sha256": "4f4b8f9b8425551916df22c4d0a9097de4f4990068f6e0072755ff837d12facc",
+  "notes": "Christmas Edition. Cena animada em Blender com Ratinha, Leki e Olly, três modos gráficos e áudio ambiente opcional. Minecraft 1.21.1 e NeoForge 21.1.265.",
+  "publishedAt": "2026-12-02T18:32:36Z"
 }
