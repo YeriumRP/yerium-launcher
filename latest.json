@@ -1,6 +1,6 @@
 {
   "version": "6.1.0",
-  "downloadUrl": "https://github.com/YeriumRP/yerium-launcher/releases/download/v6.1.0/YeriumRP-6.1.0-win-x64.zip",
+  "downloadUrl": "https://github.com/YeriumRP/yerium-launcher/releases/download/6.1.0/YeriumRP-6.1.0-win-x64.zip",
   "sha256": "3af8f072395f1fc43b273ac3100887d17896d49483ae7ed9f44fb8195de29134",
   "notes": "NeoForge atualizado para 21.1.268 no Minecraft 1.21.1. Status do servidor atualizado para br-asc-03.streethosting.com.br:25607.",
   "publishedAt": "2026-12-22T21:02:06Z"
